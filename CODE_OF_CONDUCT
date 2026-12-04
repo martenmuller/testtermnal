@@ -1,21 +1,61 @@
-Contribution guidelines
-Welcome Contributors!
-Thank you for considering contributing to the centralized repository. This document outlines the guidelines for contributing to the development of Shipping Rates and Calculations.
 
-Code style
-Please follow the coding style and conventions used in the existing codebase. This helps maintain consistency across the project.
+# Contributor Covenant Code of Conduct
 
-Documentation
-Ensure that your contributions are well-documented. Include comments in your code where necessary and provide a clear and concise description of your changes in the pull request.
+## Our Pledge
 
-Testing
-Before submitting a pull request, make sure your changes have been tested thoroughly. Include relevant test cases and ensure that existing tests pass.
+We as members, contributors, and leaders pledge to make participation in our project a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-Issue tracker
-Check the issue tracker for any open issues or feature requests. If you're working on something, please comment on the issue to let others know.
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
-Code review
-All contributions will go through a code review process. Be open to feedback and be willing to make changes if necessary. Code reviews help maintain code quality and consistency.
+## Our Standards
 
-Thank you for your contribution!
+Examples of behavior that contributes to a positive environment include:
 
+- Demonstrating empathy and kindness toward other people.
+- Being respectful of differing opinions and experiences.
+- Giving and accepting constructive feedback.
+- Accepting responsibility and apologizing to those affected by our mistakes.
+- Focusing on what is best for the community.
+
+Examples of unacceptable behavior include:
+
+- Harassment, discrimination, or insulting comments.
+- Trolling or personal attacks.
+- Publishing others' private information without permission.
+- Any other conduct that could reasonably be considered inappropriate.
+
+## Enforcement Responsibilities
+
+Project maintainers are responsible for clarifying and enforcing our standards of acceptable behavior.
+
+They have the right and responsibility to remove, edit, or reject comments, commits, code, and other contributions that are not aligned with this Code of Conduct.
+
+## Scope
+
+This Code of Conduct applies within all project spaces and when an individual is officially representing the project in public spaces.
+
+Examples of representing our project include using an official project email address or acting as an appointed representative.
+
+## Enforcement
+
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers.
+
+All complaints will be reviewed and investigated promptly and fairly.
+
+Project maintainers are responsible for maintaining the confidentiality of the reporter.
+
+## Enforcement Guidelines
+
+Project maintainers will follow these Community Impact Guidelines in determining the consequences for any action they deem in violation of this Code of Conduct:
+
+1. Correction: A private written warning.
+2. Warning: A warning with consequences for continued behavior.
+3. Temporary Ban: A temporary ban from interaction with the community.
+4. Permanent Ban: A permanent ban from the community.
+
+## Attribution
+
+This Code of Conduct is adapted from the Contributor Covenant, version 2.1.
+
+Available at:
+https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
