@@ -1,19 +1,16 @@
-Please consider the below factors while contributing
 
-Code Style:
-Maintain a consistent code style for readability.
+# Simple Interest Calculator
 
-Documentation:
-Ensure well-documented code for effective collaboration.
+## Description
+This project calculates simple interest based on the principal amount, rate of interest, and time period.
 
-Testing:
-Thoroughly test your changes before submitting a pull request.
+## Formula
+Simple Interest = (Principal * Rate * Time) / 100
 
-Issue Tracker:
-Check the Issue Tracker for tasks.
+## Inputs
+- Principal: Initial amount
+- Rate: Annual interest rate
+- Time: Duration in years
 
-Code Review:
-All contributions undergo a code review process.
-
-Licensing:
-Contributions are licensed.
+## Output
+The program displays the calculated simple interest.
